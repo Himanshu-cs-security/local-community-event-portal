@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+
+n# Local storage files
+*.local
+
+n# System files
+.DS_Store
+Thumbs.db

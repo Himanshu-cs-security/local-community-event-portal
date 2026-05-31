@@ -1,0 +1,131 @@
+﻿[
+  {
+    "id": 1,
+    "title": "Neighborhood Wellness Walk",
+    "eventType": "Health",
+    "category": "Health",
+    "city": "Springfield",
+    "location": "Maple Park Pavilion",
+    "start": "2026-08-12T09:00:00",
+    "end": "2026-08-12T11:00:00",
+    "capacity": 120,
+    "registered": 34,
+    "summary": "A community wellness walk with refreshments and health tips.",
+    "details": "Join our morning wellness walk around Maple Park. Learn breathing exercises, hydration habits, and safe outdoor movement from local wellness leaders.",
+    "organizer": "Community Health Team",
+    "image": "https://images.pexels.com/photos/40751/woman-running-surrounded-by-nature-40751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coordinates": { "lat": 40.73061, "lng": -73.935242 },
+    "resources": ["Wellness guide", "Route map"],
+    "sessions": [
+      { "title": "Opening Stretch", "speaker": "Dr. Priya Rao", "time": "09:15 AM" },
+      { "title": "Healthy Hydration", "speaker": "Coach Mateo", "time": "10:00 AM" }
+    ],
+    "speakers": [
+      { "name": "Dr. Priya Rao", "topic": "Wellness Habits" },
+      { "name": "Coach Mateo", "topic": "Active Living" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Summer Art & Craft Fair",
+    "eventType": "Arts",
+    "category": "Arts",
+    "city": "Lakeside",
+    "location": "Town Square",
+    "start": "2026-08-20T12:00:00",
+    "end": "2026-08-20T16:00:00",
+    "capacity": 80,
+    "registered": 52,
+    "summary": "A creative fair featuring local artisans, makers, and family activities.",
+    "details": "Browse booths from local artists, discover handmade gifts, and join live crafting demonstrations in the downtown square.",
+    "organizer": "Arts Council",
+    "image": "https://images.pexels.com/photos/2088202/pexels-photo-2088202.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coordinates": { "lat": 40.729515, "lng": -73.998585 },
+    "resources": ["Vendor map", "Event schedule"],
+    "sessions": [
+      { "title": "Kids Craft Workshop", "speaker": "Ava Chen", "time": "12:30 PM" },
+      { "title": "Live Painting", "speaker": "Rafael Ortiz", "time": "02:00 PM" }
+    ],
+    "speakers": [
+      { "name": "Ava Chen", "topic": "Family Activities" },
+      { "name": "Rafael Ortiz", "topic": "Creative Techniques" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Outdoor Movie Night",
+    "eventType": "Entertainment",
+    "category": "Entertainment",
+    "city": "Riverbend",
+    "location": "Riverside Lawn",
+    "start": "2026-09-03T19:30:00",
+    "end": "2026-09-03T22:00:00",
+    "capacity": 200,
+    "registered": 130,
+    "summary": "Family-friendly movie screening under the stars with popcorn and drinks.",
+    "details": "Enjoy a film on the lawn, relax with a picnic, and participate in a short Q&A with the event team after the screening.",
+    "organizer": "Parks & Recreation",
+    "image": "https://images.pexels.com/photos/710544/pexels-photo-710544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coordinates": { "lat": 40.741895, "lng": -73.989308 },
+    "resources": ["Movie lineup", "Parking map"],
+    "sessions": [
+      { "title": "Pre-show Picnic", "speaker": "Emma Davis", "time": "07:30 PM" },
+      { "title": "Film Screening", "speaker": "Community Host", "time": "08:00 PM" }
+    ],
+    "speakers": [
+      { "name": "Emma Davis", "topic": "Evening Planning" },
+      { "name": "Community Host", "topic": "Movie Night Overview" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Healthy Cooking Demo",
+    "eventType": "Health",
+    "category": "Health",
+    "city": "Midtown",
+    "location": "Community Kitchen",
+    "start": "2026-09-15T18:00:00",
+    "end": "2026-09-15T20:00:00",
+    "capacity": 50,
+    "registered": 22,
+    "summary": "Interactive cooking demonstration focused on fresh community recipes.",
+    "details": "Learn healthy meal prep techniques with a local chef, ask questions live, and take home recipe cards.",
+    "organizer": "Healthy Living Group",
+    "image": "https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coordinates": { "lat": 40.752726, "lng": -73.977229 },
+    "resources": ["Recipe packet", "Nutrition guide"],
+    "sessions": [
+      { "title": "Intro to Meal Prep", "speaker": "Chef Nina", "time": "06:15 PM" },
+      { "title": "Hands-on Demo", "speaker": "Chef Nina", "time": "07:00 PM" }
+    ],
+    "speakers": [
+      { "name": "Chef Nina", "topic": "Healthy Recipes" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Community Networking Brunch",
+    "eventType": "Social",
+    "category": "Social",
+    "city": "Downtown",
+    "location": "Elm Street Café",
+    "start": "2026-09-28T10:00:00",
+    "end": "2026-09-28T12:30:00",
+    "capacity": 70,
+    "registered": 46,
+    "summary": "Mixer for neighbors, volunteers, and organizers to connect over brunch.",
+    "details": "Meet fellow residents, learn about volunteer openings, and hear short community updates from local leaders.",
+    "organizer": "Neighborhood Network",
+    "image": "https://images.pexels.com/photos/3756523/pexels-photo-3756523.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coordinates": { "lat": 40.73061, "lng": -73.935242 },
+    "resources": ["Agenda", "Volunteer sign-up"],
+    "sessions": [
+      { "title": "Welcome & Introductions", "speaker": "Mia Patel", "time": "10:15 AM" },
+      { "title": "Volunteer Opportunities", "speaker": "Noah Ramirez", "time": "11:00 AM" }
+    ],
+    "speakers": [
+      { "name": "Mia Patel", "topic": "Community Building" },
+      { "name": "Noah Ramirez", "topic": "Volunteer Impact" }
+    ]
+  }
+]
